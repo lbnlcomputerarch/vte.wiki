@@ -1,4 +1,3 @@
-## Getting Started
 ### Dependencies
 * sbt
 * chisel3 (uploaded by sbt automatically)
