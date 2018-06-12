@@ -6,14 +6,14 @@ VTE is a library that allows fast and simple generation of C++ testers for modul
 
 Integration with existing system simulators written in C++, e.g. SST, gem5, BookSim, etc.
 
-![Improving testing environment](vte/vte_idea.png)
+![Improving testing environment](https://github.com/lbnlcomputerarch/vte/vte_idea.png)
 
 VTE is a library that allows fast and simple generation of C++ testers for modules written in Chisel and builds an efficient interface to existing C++ based simulators:
 A. Scala-based Driver generates C++ Library (verilator APIs, DUT input/output bundles, testbench etc.)
 B. Test file contains similar to chisel PeekPoke Test instructions
 C. VTE generates the Makefile that automatically combines all generated files to create the executable
 
-
+![VTE overview](https://github.com/lbnlcomputerarch/vte/overview.png)
 
 ### Authors
 Albert Chen (University of Berkeley, CA), Anastasiia Butko, Farzad Fatollahi-Fard, David Donofrio, George Michelogiannakis, John Shalf (Lawrence Berkeley National Laboratory, 1 Cyclotron Road, Berkeley, California 94720)
