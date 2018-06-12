@@ -19,8 +19,7 @@ C. VTE generates the Makefile that automatically combines all generated files to
 ![VTE overview](https://github.com/lbnlcomputerarch/vte/blob/master/overview.png)
 
 ### Authors
-* 
-Albert Chen (University of Berkeley, CA), Anastasiia Butko, Farzad Fatollahi-Fard, David Donofrio, George Michelogiannakis, John Shalf (Lawrence Berkeley National Laboratory, 1 Cyclotron Road, Berkeley, California 94720)
+[Anastasiia Butko](https://crd.lbl.gov/departments/computer-science/computer-architecture-group/staff/anastasiia-butko/) (Lawrence Berkeley National Laboratory), Albert Chen (University of Berkeley, CA), Farzad Fatollahi-Fard, David Donofrio, John Shalf (Lawrence Berkeley National Laboratory)
 
 ### License
 Verilator Testbench Environment (VTE)  Copyright (c) 2018, The Regents of the University of California, through Lawrence Berkeley National Laboratory (subject to receipt of any required approvals from the U.S. Dept. of Energy).  All rights reserved.
