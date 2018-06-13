@@ -1,7 +1,7 @@
 ### Dependencies
 * sbt
 * chisel3 (uploaded by sbt automatically)
-* lang++ or g++
+* clang++ or g++
 * verilator (v.3.904 or earlier)
 
 ### How to include VTE to your chisel project?
